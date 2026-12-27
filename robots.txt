@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://adresa-sajta.rs/sitemap.xml
+Sitemap: https://luka2454.github.io/Master-Grooming/sitemap.xml
